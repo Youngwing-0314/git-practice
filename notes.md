@@ -1,1 +1,1 @@
-Learning Git: commit, branch, push, PR
+Version A: Git is a save system
